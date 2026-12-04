@@ -28,7 +28,7 @@ RUN npm run build
 # ============================================
 FROM nginx:alpine AS runner
 
-# Remove default Nginx content/config
+# Remove default Nginx content/config.
 RUN rm -rf /usr/share/nginx/html/*
 RUN rm -f /etc/nginx/conf.d/default.conf
 
