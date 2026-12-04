@@ -16,8 +16,8 @@ RUN npm install
 COPY . .
 
 # API URL available during Vite build
-ARG VITE_API_BASE_URL=
-ENV VITE_API_BASE_URL=${VITE_API_BASE_URL}
+ARG VITE_API_BASE_URL=/api
+ENV VITE_API_BASE_URL=${VITE_API_BASE_URL}/api
 
 # Build production application
 RUN npm run build
